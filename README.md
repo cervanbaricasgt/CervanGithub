@@ -15,5 +15,5 @@ I am a Bachelor of Science in Information Technology (BSIT) student who is passi
 I enjoy playing volleyball, playing online games, exploring technology, learning about computers, and spending time with my pets. I also love creating art, discovering new things, and learning skills that help me improve myself.
 
 ## 🌟 My Projects
-📂 Midterm Lab Task 1 - [Array](LabTask1/test.md)   
+📂 Midterm Lab Task 1 - [Array](LabTask1/array.md)   
  
