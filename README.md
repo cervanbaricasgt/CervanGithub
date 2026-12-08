@@ -1,5 +1,5 @@
 # CervanGithub
-# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Peter Parker, Welcome to my Portfolio
+# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Cervan Baricas, Welcome to my Portfolio!
 <img src="cervan.png" width="20%">
 
 Welcome to my **Web Development Portfolio**! This portfolio contains my WS101 lab exercises, showcasing my skills in organizing, managing, and handling data based on what I learned in class. It reflects my progress and understanding of the subject.
