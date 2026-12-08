@@ -1,4 +1,4 @@
-# Hi <img src="hi.gif" width="10%"> My name is Cervan Baricas, Welcome to my Portfolio!
+# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Cervan Baricas, Welcome to my Portfolio!
 <img src="cervan.png" width="20%">
 
 Welcome to my **Intermidiate Programming Portfolio**! This portfolio showcases my learning journey, activities, projects, and skills developed throughout the course. It reflects my understanding of programming concepts, problem-solving, and writing code. Through this experience, I continue to improve my knowledge and develop my skills as a future IT professional.
