@@ -15,6 +15,6 @@ I am a Bachelor of Science in Information Technology (BSIT) student who is passi
 I enjoy playing volleyball, playing online games, exploring technology, learning about computers, and spending time with my pets. I also love creating art, discovering new things, and learning skills that help me improve myself.
 
 ## 🌟 My Projects
-📂 Midterm Lab Task 1 - [Array](Labtask1/105_BARICAS_CERVAN_2DARRAY.pdf)
+📂 Midterm Lab Task 1 - [2D Array](Labtask1/105_BARICAS_CERVAN_2DARRAY.pdf)
 📂 Midterm Lab Task 2 - [3D ARRAY](Labtask2/105_BARICAS_CERVAN_3DARRAY.pdf)
 📂 Midterm Lab Task 3 - [JAVA METHODS](Labtask3/105_BARICAS_CERVAN_JAVAMETHODS.pdf)
