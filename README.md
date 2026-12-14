@@ -16,4 +16,5 @@ I enjoy playing volleyball, playing online games, exploring technology, learning
 
 ## 🌟 My Projects
 📂 Midterm Lab Task 1 - [Array](Labtask1/105_BARICAS_CERVAN_ARRAY.pdf)
- 
+📂 Midterm Lab Task 2 - [3D ARRAY](Labtask2/105_BARICAS_CERVAN_3DARRAY.pdf)
+📂 Midterm Lab Task 3 - [JAVA METHODS](Labtask3/105_BARICAS_CERVAN_METHODS.pdf)
